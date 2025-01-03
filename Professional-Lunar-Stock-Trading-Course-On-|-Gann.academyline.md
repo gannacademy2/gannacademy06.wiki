@@ -1,4 +1,5 @@
-![](https://www.diigo.com/file/image/bqseossazqqcdeoqeozocqpqprd/98ef4808bd308cc3193d067efc482bef.jpg)
+![](https://qph.cf2.quoracdn.net/main-qimg-fa6e67ba4f3cc1fdf0b748794f6ddaf6)
+
 
 **Achieve Trading Success with [GannAcademy’s](https://gann.academy/) Expert Courses**
 
